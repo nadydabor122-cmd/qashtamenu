@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>منيو قشطة </title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+      .social-links {
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+}
+.social-links a {
+    color: white;
+    font-size: 1.8rem;
+    transition: transform 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+}
+.social-links a:hover {
+    transform: scale(1.2);
+    color: var(--gold);
+}
+.fb-icon:hover { color: #1877F2; } /* لون فيسبوك عند الوقوف عليه */
+.tt-icon:hover { color: #ff0050; } /* لون تيك توك عند الوقوف عليه */
+      
+      :root { --blue: #1b4797; --gold: #ffd700; --bg: #f0f2f5; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Cairo', sans-serif; background-color: var(--bg); direction: rtl; }
+
+        .q-banner {
+            width: 100%; min-height: 400px; 
+            background: linear-gradient(135deg, var(--blue) 0%, #3a7bd5 100%);
+            color: white; display: flex; flex-direction: column; align-items: center; justify-content: center;
+            position: relative; border-bottom: 8px solid var(--gold); padding: 40px 0; 
+        }
+        .q-logo {
+            width: 140px; height: 140px; background: white; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            border: 4px solid white; margin-bottom: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .q-logo img { width: 110%; height: auto; object-fit: contain; }
+        .banner-text h1 { font-weight: 900; font-size: 2.8rem; margin: 0; }
+        .slogan { color: var(--gold); font-weight: 900; font-size: 2rem; font-style: italic; }
+        .hotline {
+            background: rgba(255, 255, 255, 0.2); padding: 10px 35px; border-radius: 35px;
+            font-size: 1.5rem; font-weight: 900; border: 2px solid rgba(255, 255, 255, 0.4);
+            display: inline-flex; align-items: center; justify-content: center; gap: 15px; margin-top: 15px;
+        }
+
+        .menu-container { padding: 30px 15px 120px; max-width: 600px; margin: 0 auto; }
+        .cat-wrapper { margin-bottom: 25px; }
+        .cat-bar {
+            background: #fff; height: 95px; border-radius: 25px;
+            display: flex; align-items: center; justify-content: center;
+            cursor: pointer; position: relative; border: 1px solid #eee;
+        }
+        .pill-tab {
+            background: var(--blue); height: 48px; width: 250px; 
+            padding: 0 45px 0 10px; border-radius: 50px; 
+            display: flex; align-items: center; justify-content: center; position: relative;
+        }
+        .pill-tab span { color: #fff; font-weight: 900; font-size: 1.15rem; }
+        .float-img {
+            position: absolute; right: -30px; top: 50%; transform: translateY(-50%);
+            width: 85px; height: 85px; object-fit: cover; border-radius: 50%;
+            border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.2); z-index: 10;
+        }
+
+        .content {
+            max-height: 0; overflow: hidden; transition: max-height 0.4s ease-out;
+            background: #fff; margin: -10px 10px 0; border-radius: 0 0 25px 25px; border: 1px solid #eee;
+        }
+        .content.open { max-height: 15000px; padding: 35px 20px 20px; }
+        .row { display: flex; justify-content: space-between; align-items: center; padding: 12px 5px; border-bottom: 1px solid #f1f1f1; }
+        .name { font-weight: 700; color: #333; font-size: 1rem; flex: 1; text-align: right; }
+        .prices { display: flex; gap: 5px; }
+        .p-box { background: #f0f4ff; color: var(--blue); padding: 5px 8px; border-radius: 10px; font-weight: 900; min-width: 45px; text-align: center; border: 1px solid #d0e1ff; font-size: 0.9rem; }
+
+        .wa-btn {
+            position: fixed; bottom: 25px; left: 20px; right: 20px;
+            background: #25d366; color: white; text-align: center; padding: 18px;
+            border-radius: 50px; text-decoration: none; font-weight: 900; z-index: 9999;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+   <header class="q-banner">
+    <div class="q-logo"><img src="logo white.png"></div>
+    <h1>قشطة</h1>
+    <p> <span class="slogan">حلى يومك</span></p>
+    
+    <div class="hotline">
+        <span>01272000064</span> 
+        <i class="fa fa-phone-volume"></i>
+    </div>
+
+    <div class="social-links">
+        <a href="https://www.facebook.com/share/1AqUm3LGEW/" target="_blank" class="fb-icon">
+            <i class="fab fa-facebook"></i>
+        </a>
+        <a href="https://www.tiktok.com/@halawanyqeshta1?_r=1&_t=ZN-95Oiwci49pu" target="_blank" class="tt-icon">
+            <i class="fab fa-tiktok"></i>
+        </a>
+    </div>
+</header>
+
+    <div class="menu-container">
+
+        <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="كنافه.jpg" class="float-img">
+                    <span>قسم الكنافة</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">كنافة سادة</span><div class="prices"><div class="p-box">45</div><div class="p-box">85</div><div class="p-box">170</div></div></div>
+                <div class="row"><span class="name">كنافة قشطة</span><div class="prices"><div class="p-box">45</div><div class="p-box">85</div><div class="p-box">170</div></div></div>
+                <div class="row"><span class="name">كنافة عسلية</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">كنافة نوتيلا</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">كنافة مدلعة</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">كنافة بلح</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">كنافة كورنية</span><div class="prices"><div class="p-box">55</div><div class="p-box">110</div><div class="p-box">220</div></div></div>
+                <div class="row"><span class="name">كنافة مانجو</span><div class="prices"><div class="p-box">55</div><div class="p-box">110</div><div class="p-box">220</div></div></div>
+                <div class="row"><span class="name">كنافة أساور</span><div class="prices"><div class="p-box">60</div><div class="p-box">120</div><div class="p-box">240</div></div></div>
+                <div class="row"><span class="name">كنافة لوتس</span><div class="prices"><div class="p-box">60</div><div class="p-box">120</div><div class="p-box">240</div></div></div>
+                <div class="row"><span class="name">كنافة عثمانلي</span><div class="prices"><div class="p-box">60</div><div class="p-box">120</div><div class="p-box">240</div></div></div>
+                <div class="row"><span class="name">كنافة بلورية</span><div class="prices"><div class="p-box">70</div><div class="p-box">140</div><div class="p-box">280</div></div></div>
+                <div class="row"><span class="name">كنافة بورمة</span><div class="prices"><div class="p-box">70</div><div class="p-box">140</div><div class="p-box">280</div></div></div>
+                <div class="row"><span class="name">كنافة مكسرات</span><div class="prices"><div class="p-box">80</div><div class="p-box">160</div><div class="p-box">320</div></div></div>
+            </div>
+        </div>
+
+        <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="بسبوسه.jpg" class="float-img">
+                    <span>قسم البسبوسة</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">بسبوسة سادة</span><div class="prices"><div class="p-box">45</div><div class="p-box">85</div><div class="p-box">170</div></div></div>
+                <div class="row"><span class="name">بسبوسة نوتيلا</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">بسبوسة قشطة</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">بسبوسة تركي</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">بسبوسة لوتس</span><div class="prices"><div class="p-box">55</div><div class="p-box">110</div><div class="p-box">220</div></div></div>
+                <div class="row"><span class="name">بسبوسة بندق</span><div class="prices"><div class="p-box">60</div><div class="p-box">120</div><div class="p-box">240</div></div></div>
+            </div>
+        </div>
+
+        <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="جلاش.jpg" class="float-img">
+                    <span>قسم الجلاش</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">جلاش كريمة</span><div class="prices"><div class="p-box">45</div><div class="p-box">85</div><div class="p-box">170</div></div></div>
+                <div class="row"><span class="name">جلاش سادة</span><div class="prices"><div class="p-box">45</div><div class="p-box">90</div><div class="p-box">180</div></div></div>
+                <div class="row"><span class="name">جلاش حجاب</span><div class="prices"><div class="p-box">45</div><div class="p-box">90</div><div class="p-box">180</div></div></div>
+                <div class="row"><span class="name">جلاش زنود مكسرات</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">جلاش سنورة</span><div class="prices"><div class="p-box">60</div><div class="p-box">120</div><div class="p-box">240</div></div></div>
+                <div class="row"><span class="name">بقلاوة بيضاء</span><div class="prices"><div class="p-box">60</div><div class="p-box">120</div><div class="p-box">240</div></div></div>
+            </div>
+        </div>
+
+        <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="زيوت.jpg" class="float-img">
+                    <span>قسم الزيوت</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">صوابع زينب</span><div class="prices"><div class="p-box">35</div><div class="p-box">70</div><div class="p-box">140</div></div></div>
+                <div class="row"><span class="name">زلابية</span><div class="prices"><div class="p-box">35</div><div class="p-box">70</div><div class="p-box">140</div></div></div>
+                <div class="row"><span class="name">مشبك</span><div class="prices"><div class="p-box">35</div><div class="p-box">70</div><div class="p-box">140</div></div></div>
+                <div class="row"><span class="name">بلح الشام سادة</span><div class="prices"><div class="p-box">35</div><div class="p-box">70</div><div class="p-box">140</div></div></div>
+                <div class="row"><span class="name">بلح الشام قشطة</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">بلح الشام فواكه</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+            </div>
+        </div>
+
+        <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="الدلع.jpg" class="float-img">
+                    <span>قسم الدلع</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">عزيزية</span><div class="prices"><div class="p-box">45</div><div class="p-box">85</div><div class="p-box">170</div></div></div>
+                <div class="row"><span class="name">رموش ست سادة</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">لينزا</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">رواني</span><div class="prices"><div class="p-box">50</div><div class="p-box">100</div><div class="p-box">200</div></div></div>
+                <div class="row"><span class="name">مادلين</span><div class="prices"><div class="p-box">55</div><div class="p-box">110</div><div class="p-box">220</div></div></div>
+                <div class="row"><span class="name">شكلمة</span><div class="prices"><div class="p-box">95</div><div class="p-box">190</div><div class="p-box">380</div></div></div>
+            </div>
+        </div>
+
+        <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="كبات.jpg" class="float-img">
+                    <span>الكب والطواجن</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">ترايفل</span><div class="p-box">15</div></div>
+                <div class="row"><span class="name">كنافة مانجو ميني</span><div class="p-box">40</div></div>
+                <div class="row"><span class="name">ديسباسيتو نوتيلا ميني</span><div class="p-box">45</div></div>
+                <div class="row"><span class="name">ديسباسيتو لوتس ميني</span><div class="p-box">50</div></div>
+                <div class="row"><span class="name">كب موس شوكولاتة</span><div class="p-box">50</div></div>
+                <div class="row"><span class="name">كب موس ريد</span><div class="p-box">50</div></div>
+                <div class="row"><span class="name">كب موس مانجو</span><div class="p-box">50</div></div>
+                <div class="row"><span class="name">باباظ</span><div class="p-box">50</div></div>
+                <div class="row"><span class="name">كب مدلعة</span><div class="p-box">50</div></div>
+                <div class="row"><span class="name">طاجن نوتيلا</span><div class="p-box">55</div></div>
+                <div class="row"><span class="name">طاجن لوتس</span><div class="p-box">65</div></div>
+                <div class="row"><span class="name">تشيز كيك</span><div class="p-box">65</div></div>
+                <div class="row"><span class="name">مولتن كيك</span><div class="p-box">70</div></div>
+                <div class="row"><span class="name">باكيت مدلعة</span><div class="p-box">75</div></div>
+                <div class="row"><span class="name">كنافة مانجو كب</span><div class="p-box">80</div></div>
+                <div class="row"><span class="name">ديسباسيتو نوتيلا كبير</span><div class="p-box">85</div></div>
+                <div class="row"><span class="name">ديسباسيتو لوتس كبير</span><div class="p-box">95</div></div>
+                <div class="row"><span class="name">كيكة الهبة</span><div class="p-box">130</div></div>
+                <div class="row"><span class="name">الفزعة شوكولاتة</span><div class="p-box">130</div></div>
+            </div>
+        </div>
+
+        <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="قشطوطه.jpg" class="float-img">
+                    <span>قسم القشطوطة</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">قشطوطة سادة</span><div class="p-box">60</div></div>
+                <div class="row"><span class="name">قشطوطة كراميل</span><div class="p-box">65</div></div>
+                <div class="row"><span class="name">قشطوطة نوتيلا</span><div class="p-box">70</div></div>
+                <div class="row"><span class="name">قشطوطة لوتس</span><div class="p-box">75</div></div>
+                <div class="row"><span class="name">قشطوطة مانجو</span><div class="p-box">75</div></div>
+                <div class="row"><span class="name">ميكس خريطة</span><div class="p-box">75</div></div>
+            </div>
+        </div>
+
+        <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="كشري.JPG" class="float-img">
+                    <span>كشري الحلو</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">كشري نوتيلا</span><div class="prices"><div class="p-box">40</div><div class="p-box">70</div></div></div>
+                <div class="row"><span class="name">كشري لوتس</span><div class="prices"><div class="p-box">45</div><div class="p-box">75</div></div></div>
+                <div class="row"><span class="name">كشري مانجو</span><div class="prices"><div class="p-box">45</div><div class="p-box">80</div></div></div>
+                <div class="row"><span class="name">كشري ميكس خريطة</span><div class="prices"><div class="p-box">50</div><div class="p-box">85</div></div></div>
+            </div>
+        </div>
+
+ <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="تورت.jpg" class="float-img">
+                    <span>قسم التورت</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">تورتة ميني</span><div class="p-box">130</div></div>
+                <div class="row"><span class="name">تورتة قلب صغير</span><div class="p-box">275</div></div>
+                <div class="row"><span class="name">تورتة قلب كبير</span><div class="p-box">375</div></div>
+                <div class="row"><span class="name">تورتة مقاس 20</span><div class="p-box">270</div></div>
+                <div class="row"><span class="name">تورتة مقاس 24</span><div class="p-box">370</div></div>
+                <div class="row"><span class="name">تورتة مقاس 26</span><div class="p-box">410</div></div>
+            </div>
+        </div>
+
+        <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="جاتوه.jpg" class="float-img">
+                    <span>قسم الجاتوه</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">قطعة جاتوه لوكس</span><div class="p-box">27</div></div>
+                <div class="row"><span class="name">قطعة جاتوه سوبر لوكس</span><div class="p-box">30</div></div>
+                <div class="row"><span class="name">قطعة جاتوه ملفية</span><div class="p-box">30</div></div>
+                <div class="row"><span class="name">قطعة اكلير</span><div class="p-box">30</div></div>
+                <div class="row"><span class="name">ملفية سوارية </span><div class="p-box">85</div></div>
+                <div class="row"><span class="name">جاتوه سوارية </span><div class="p-box">85</div></div>
+                <div class="row"><span class="name">دستة جاتوه لوكس</span><div class="p-box">324</div></div>
+                <div class="row"><span class="name">دستة جاتوه سوبر لوكس</span><div class="p-box">360</div></div>
+            </div>
+        </div>
+<div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="حجز.jpg" class="float-img">
+                    <span>تورت الحجز</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">تورتة مقاس 20*20 (نص ونص)</span><div class="p-box">450</div></div>
+                <div class="row"><span class="name">تورتة مقاس 30*30 (نص ونص)</span><div class="p-box">650</div></div>
+                <div class="row"><span class="name">إضافة صورة</span><div class="p-box">100</div></div>
+                
+                <div class="row"><span class="name">تورتة مقاس 30*40 (نص ونص)</span><div class="p-box">800</div></div>
+                <div class="row"><span class="name">إضافة صورة</span><div class="p-box">120</div></div>
+                
+                <div class="row"><span class="name">تورتة مقاس 40*40 (نص ونص)</span><div class="p-box">900</div></div>
+                <div class="row"><span class="name">إضافة صورة</span><div class="p-box">120</div></div>
+                
+                <div class="row"><span class="name">تورتة مقاس 40*60 (نص ونص)</span><div class="p-box">1450</div></div>
+                <div class="row"><span class="name">إضافة صورة</span><div class="p-box">150</div></div>
+                
+                <div class="row"><span class="name">تورتة مدوره مقاس 28</span><div class="p-box">495</div></div>
+                <div class="row"><span class="name">تورتة مدوره مقاس 30</span><div class="p-box">575</div></div>
+                <div class="row"><span class="name">تورتة 3 دور</span><div class="p-box">1450</div></div>
+            </div>
+        </div>
+
+       <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="البان.jpg" class="float-img">
+                    <span>قسم الألبان</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">أرز لبن سادة</span><div class="p-box">30</div></div>
+                <div class="row"><span class="name">أم علي</span><div class="p-box">45</div></div>
+            </div>
+        </div>
+
+        <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="المشكل.JPEG" class="float-img">
+                    <span>كيلو المشكل</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">كيلو المشكل السادة</span><div class="p-box">170</div></div>
+                <div class="row"><span class="name">كيلو المشكل ميكس</span><div class="p-box">200</div></div>
+                <div class="row"><span class="name">كيلو المشكل اللوكس</span><div class="p-box">240</div></div>
+            </div>
+        </div>
+
+        <div class="cat-wrapper">
+            <div class="cat-bar" onclick="toggle(this)">
+                <div class="pill-tab">
+                    <img src="علبه.jpg" class="float-img">
+                    <span>علب الأفراح</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="row"><span class="name">علبة أفراح (جاتوه + باتيه + معلقة)</span><div class="p-box">35</div></div>
+            </div>
+        </div>
+
+    <a href="https://wa.me/201272000064" class="wa-btn"><i class="fab fa-whatsapp"></i> اطلب الآن عبر واتساب</a>
+
+    <script>
+        function toggle(el) {
+            const content = el.nextElementSibling;
+            content.classList.toggle('open');
+            document.querySelectorAll('.content').forEach(c => { if (c !== content) c.classList.remove('open'); });
+        }
+    </script>
+</body>
+</html>
